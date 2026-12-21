@@ -19,7 +19,7 @@
 
   <line x1="120" y1="94" x2="640" y2="94" stroke="url(#ruleGrad)" stroke-width="1.5"/>
 
-  <text x="380" y="124" text-anchor="middle" font-family="'Courier New', monospace" font-size="16" fill="#9ca3af">backend &amp; security engineer — money &amp; secrets, proven correct</text>
+  <text x="380" y="124" text-anchor="middle" font-family="'Courier New', monospace" font-size="16" fill="#9ca3af">forward deployed engineer — embedded with teams, shipping end-to-end</text>
   <text x="380" y="150" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" fill="#6b7280">Rust <tspan fill="#DC2626">·</tspan> Python <tspan fill="#DC2626">·</tspan> TypeScript</text>
 </svg>
 
@@ -36,12 +36,26 @@
 
 ### About
 
-Final-year ICT student (graduating June 2027) who builds and ships **backend and security software** — in Rust, Python and TypeScript. I care about systems that are correct by construction and verifiable by CI: encrypted protocols with formal models, APIs with real auth and rate limits, and products that actually get deployed. **Multiple verified high-severity vulnerability reports on HackerOne.** Published SDKs for an AI-agent memory API to **npm** and **PyPI**.
+**Forward Deployed Engineer** — final-year ICT student (graduating June 2027) who embeds with a team, turns an ambiguous ask into a scoped plan, and ships the backend, APIs and integrations that make it real.
+
+I build in **Rust, Python and TypeScript**, with a security engineer's bias toward systems that are correct by construction and verified in CI: formally modeled protocols, APIs with real auth and rate limits, and products that are deployed and used — not demoed. **Multiple verified high-severity vulnerability reports on HackerOne.** Published SDKs on **npm** and **PyPI**.
 
 ---
 
 > ⚡ **Available for internships, part-time & contract engagements (20–30 h/wk) immediately — full-time from June 2027. Open to relocation.**
 
+---
+
+## How I Work
+
+| | |
+|---|---|
+| **01 · Embed & scope** | Sit with the problem: users, constraints, data, edge cases. Turn vague requirements into a concrete delivery plan. |
+| **02 · Ship the vertical slice** | Backend, API, integrations, UI when needed — deployed and working, early and often. |
+| **03 · Harden it** | Auth, rate limits, billing, CI gates, fuzzing; formal models where correctness matters. |
+| **04 · Hand over** | Docs, tests and runbooks so the team owns it after I leave. |
+
+---
 
 ## Featured Work
 
@@ -66,19 +80,19 @@ Final-year ICT student (graduating June 2027) who builds and ships **backend and
 </td>
 <td width="33%" valign="top">
 
-### <a href="https://github.com/ghassan-gaidi/crypto-empire">Crypto Empire</a>
-<sub>Python · Flask · Live</sub>
+### <a href="https://github.com/ghassan-gaidi/neura">neura</a>
+<sub>TypeScript · Python · Live</sub>
 
-**Autonomous crypto-intelligence platform** — live dashboard + Telegram bot, end-to-end monetized.
+**Managed memory API for AI agents** — drop-in persistent memory, state, webhooks and metered payments.
 
-- Dashboard: top-20 markets, multi-chain gas, whale tracker, portfolios, yields
-- **50+ Telegram commands** via `@Crypt0Emp1reBot`, webhook + polling modes
-- **30+ REST endpoints**, token-bucket rate limiting, premium tiers via **Polar.sh**
-- 4 GitHub Actions crons keep data fresh; hardened auth + secret-scan CI
+- **TS + Python SDKs on npm and PyPI** (`neura-api`)
+- Semantic memory search, batch ops, HMAC-signed webhooks with retry
+- **USDC payments via x402** on Base · usage metering · key management dashboard
+- Next.js 16 + Supabase + pgvector · deployed on Vercel
 
-[![live](https://img.shields.io/badge/live-crypto--empire--ten.vercel.app-000?style=flat-square)](https://crypto-empire-ten.vercel.app)
-[![bot](https://img.shields.io/badge/bot-%40Crypt0Emp1reBot-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Crypt0Emp1reBot)
-[![API](https://img.shields.io/badge/API-30%2B%20endpoints-DC2626?style=flat-square)](https://crypto-empire-ten.vercel.app/docs)
+[![live](https://img.shields.io/badge/live-neura--blond.vercel.app-000?style=flat-square)](https://neura-blond.vercel.app)
+[![npm](https://img.shields.io/badge/npm-neura--api-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/neura-api)
+[![PyPI](https://img.shields.io/badge/PyPI-neura--api--python-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/neura-api-python/)
 
 </td>
 <td width="33%" valign="top">
@@ -101,6 +115,13 @@ Final-year ICT student (graduating June 2027) who builds and ships **backend and
 </tr>
 </table>
 
+**Also shipped**
+
+- **[Dominion](https://github.com/ghassan-gaidi/Dominion)** — live crypto-intelligence dashboard + 50+ command Telegram bot, 30+ REST endpoints, premium tiers via Polar.sh
+- **[parrot](https://github.com/ghassan-gaidi/parrot)** — diff-scoped Rust CLI that audits tests and mutation-tests only the code a PR changed
+- **[cyrus-relay](https://github.com/ghassan-gaidi/cyrus-relay)** — OpenAI-compatible LLM gateway with a free tier and USDC settlement
+- **[route-tn](https://github.com/ghassan-gaidi/route-tn)** — offline Tunisian driving-test revision app (240 corrected exam questions)
+
 ---
 
 ## Security Research
@@ -118,8 +139,8 @@ Multiple vulnerability reports submitted on **HackerOne**, verified at **high se
 **Languages**
 `Rust` `Python` `TypeScript` `JavaScript` `SQL`
 
-**Backend & web**
-`REST API design` `Flask` `Next.js` `Supabase` `SQLite` `webhooks` `usage-based billing`
+**Backend & integration**
+`REST API design` `Flask` `Next.js` `Supabase` `SQLite` `webhooks` `usage-based billing` `x402 / USDC payments`
 
 </td>
 <td width="50%" valign="top">
@@ -128,7 +149,7 @@ Multiple vulnerability reports submitted on **HackerOne**, verified at **high se
 `vulnerability research` `API security` `applied cryptography` `formal modeling (Tamarin)` `fuzz testing`
 
 **Tools**
-`Git` `GitHub Actions (CI)` `Linux` `npm` `PyPI`
+`Git` `GitHub Actions (CI)` `Linux` `Vercel` `npm` `PyPI`
 
 </td>
 </tr>
