@@ -174,6 +174,8 @@ Université de Carthage, Faculté des Sciences de Bizerte
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ghassan-gaidi&theme=dark&hide_border=true&count_private=true&layout=compact&bg_color=00000000&text_color=9ca3af&title_color=ffffff)
 
+<img src="./assets/loc-heatmap.svg" alt="Lines of code written per day heatmap and daily additions vs deletions" width="760" />
+
 </div>
 
 ---
