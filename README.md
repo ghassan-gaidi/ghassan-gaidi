@@ -170,10 +170,6 @@ Université de Carthage, Faculté des Sciences de Bizerte
 
 ### GitHub activity
 
-![Stats](https://github-readme-stats.vercel.app/api?username=ghassan-gaidi&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true&bg_color=00000000&text_color=9ca3af&title_color=ffffff&icon_color=DC2626)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ghassan-gaidi&theme=dark&hide_border=true&count_private=true&layout=compact&bg_color=00000000&text_color=9ca3af&title_color=ffffff)
-
 <a href="https://github.com/ghassan-gaidi/ghassan-gaidi/actions/workflows/loc-heatmap.yml">
   <img src="./assets/loc-heatmap.svg" alt="Lines of code written per day heatmap and daily additions vs deletions" width="760" />
 </a>
