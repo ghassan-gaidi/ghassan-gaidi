@@ -80,36 +80,36 @@ I build in **Rust, Python and TypeScript**, with a security engineer's bias towa
 </td>
 <td width="33%" valign="top">
 
-### <a href="https://github.com/ghassan-gaidi/neura">neura</a>
-<sub>TypeScript · Python · Live</sub>
+### <a href="https://github.com/ghassan-gaidi/parrot">parrot</a>
+<sub>Rust · Developer Tools</sub>
 
-**Managed memory API for AI agents** — drop-in persistent memory, state, webhooks and metered payments.
+**Diff-scoped test-quality CLI** — finds weak tests and proves which changed behavior your suite protects.
 
-- **TS + Python SDKs on npm and PyPI** (`neura-api`)
-- Semantic memory search, batch ops, HMAC-signed webhooks with retry
-- **USDC payments via x402** on Base · usage metering · key management dashboard
-- Next.js 16 + Supabase + pgvector · deployed on Vercel
+- Mutation-tests **only changed code** across Rust, Python and TypeScript/JavaScript
+- Static audit detects false positives, skipped tests and orphaned assertions
+- GitHub Action, SARIF, JSON, HTML and Markdown reports
+- Published to **crates.io** with Linux, macOS and Windows binaries
 
-[![live](https://img.shields.io/badge/live-neura--blond.vercel.app-000?style=flat-square)](https://neura-blond.vercel.app)
-[![npm](https://img.shields.io/badge/npm-neura--api-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/neura-api)
-[![PyPI](https://img.shields.io/badge/PyPI-neura--api--python-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/neura-api-python/)
+[![stars](https://img.shields.io/github/stars/ghassan-gaidi/parrot?style=flat-square&logo=github&label=stars)](https://github.com/ghassan-gaidi/parrot)
+[![release](https://img.shields.io/github/v/release/ghassan-gaidi/parrot?style=flat-square&logo=rust&label=release)](https://github.com/ghassan-gaidi/parrot/releases)
+[![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/ghassan-gaidi/parrot)
 
 </td>
 <td width="33%" valign="top">
 
-### <a href="https://github.com/ghassan-gaidi/drops.codes">drops.codes</a>
-<sub>TypeScript · Next.js 16 · Live</sub>
+### <a href="https://github.com/ghassan-gaidi/neura">neura</a>
+<sub>TypeScript · Python · Live</sub>
 
-**File-sharing platform** — upload, share, track. A WeTransfer alternative with teeth.
+**Managed memory API for AI agents** — persistent state, semantic search and metered payments.
 
-- No-signup uploads to **500 MB**: password protection, expiry, QR codes
-- **12+ in-browser viewers** — PDF, code, EPUB, spreadsheets, ZIP, torrents
-- **Build & Host**: write HTML/CSS/JS in the browser, publish instantly
-- Team workspaces + analytics; subscriptions via **Dodo Payments**
+- TypeScript and Python SDKs published on **npm** and **PyPI**
+- HMAC-signed webhooks, batch operations and key-based usage metering
+- **USDC payments via x402** on Base · semantic search with pgvector
+- Next.js 16 + Supabase · deployed and maintained on Vercel
 
-[![live](https://img.shields.io/badge/live-dropscodes.vercel.app-000?style=flat-square)](https://dropscodes.vercel.app)
-[![Next.js](https://img.shields.io/badge/Next.js-16-000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org)
-[![Supabase](https://img.shields.io/badge/Supabase-Postgres-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com)
+[![live](https://img.shields.io/badge/live-neura--blond.vercel.app-000?style=flat-square)](https://neura-blond.vercel.app)
+[![npm](https://img.shields.io/badge/npm-neura--api-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/neura-api)
+[![PyPI](https://img.shields.io/badge/PyPI-neura--api--python-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/neura-api-python/)
 
 </td>
 </tr>
@@ -118,7 +118,8 @@ I build in **Rust, Python and TypeScript**, with a security engineer's bias towa
 **Also shipped**
 
 - **[Dominion](https://github.com/ghassan-gaidi/Dominion)** — live crypto-intelligence dashboard + 50+ command Telegram bot, 30+ REST endpoints, premium tiers via Polar.sh
-- **[parrot](https://github.com/ghassan-gaidi/parrot)** — diff-scoped Rust CLI that audits tests and mutation-tests only the code a PR changed
+- **[drops.codes](https://github.com/ghassan-gaidi/drops.codes)** — file-sharing SaaS with 500 MB uploads, 12+ in-browser viewers, team workspaces and Dodo Payments
+- **[stm32-kicad-library](https://github.com/ghassan-gaidi/stm32-kicad-library)** — 3,283 STM32 symbols, 243 board symbols and 31 measured KiCad footprints from pinned sources
 - **[cyrus-relay](https://github.com/ghassan-gaidi/cyrus-relay)** — OpenAI-compatible LLM gateway with a free tier and USDC settlement
 - **[route-tn](https://github.com/ghassan-gaidi/route-tn)** — offline Tunisian driving-test revision app (240 corrected exam questions)
 
